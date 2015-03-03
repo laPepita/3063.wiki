@@ -5,7 +5,7 @@
   *  Easy to learn
   *  Easy to remember
 
-## Question 1
+## Question 1 ----------------------------------------
 
 ### Public phone
  * Type of user, context of use and activity
@@ -37,7 +37,7 @@
    * Makes people contactable
    * Users are just about everyone
 
-## Question 2
+## Question 2 ----------------------------------------
 
 ### Room description
  * Layouts and facilities 
@@ -70,7 +70,7 @@
  * Bad things about the room
    * Only specific to apple (mac) keypad and mouse
 
-## Question 3
+## Question 3 ----------------------------------------
 
 ### Bad designs
 
@@ -80,7 +80,16 @@
 
  * The websites suggests many design fixes to the presented problems
 
-## Question 4
+## Question 4 ----------------------------------------
 
 ### More bad designs
 
+ * Typically people gaze at a screen in a "Z" fashion 
+
+ * It must be clear to navigate it 
+
+ * Creativity can add unnecessary complexity.
+
+ * If you want to get people to adopt a change then it must be **easier** to use
+
+# SIMPLICITY is the most important 
