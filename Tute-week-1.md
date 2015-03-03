@@ -1,9 +1,9 @@
  # 3063 Tute 1
 
 Usability
-    * Easy to use
-    * Easy to learn
-    * Easy to remember
+  *  Easy to use
+  *  Easy to learn
+  *  Easy to remember
 
 ## Question 1
 
