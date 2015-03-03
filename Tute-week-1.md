@@ -1,6 +1,6 @@
- # 3063 Tute 1
+# 3063 Tute 1
 
-Usability
+**Usability**
   *  Easy to use
   *  Easy to learn
   *  Easy to remember
