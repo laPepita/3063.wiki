@@ -31,3 +31,36 @@ design.
 page. What is this? - The Dog
 
 ## Question 2 ----------------------------------------
+
+The following items (i – vii) are examples of websites that use metaphors. For each website:
+a. State what metaphor is used.
+b. Explain the purpose(s) of the metaphor and it is used.
+c. How useful and effective do you think the metaphor is? Explain your answer considering
+the purpose of the website and the potential visitors. 
+
+i. http://home.disney.com.au/
+ * Showcase or store type setting for kids (simple)
+ * To split groups of things up and make it simple to get what a child wants
+ * Very useful, Simple and obvious which suits the typical user (A child)
+
+ii. http://www.templar.com/oldsite
+ * apartment building/ high rise (high level but contains multiple low level metaphors)
+ * Different levels to represent the different staff in their own personal office.
+ * Geared towards gamers???? or maybe website that froth over flashplayer and slow websites.
+
+iii. http://www.templar.com/
+ * Castle 
+ * Different rooms or places
+ * Geared towards gamers???? or maybe website that froth over flashplayer and slow websites.
+
+iv. http://www.gildedotter.com/home.htm
+ * Cafe
+ * To show an interactive cafe and get people to select what they might be used to
+ * 
+
+v. http://www.nandos.com.my/
+ * Kitchen
+ * 
+ * 
+
+### Usability should be the # 1 focus for interfaces, Metaphors should be simple and explanatory.
